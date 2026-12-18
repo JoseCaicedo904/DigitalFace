@@ -1,5 +1,7 @@
 # DigitalFace website context
 
+The corporate footer now opens the ten-page Spanish PDF directly in both languages. The standalone reader URLs still work. The corrected footer awaits the owner's deployment. The live PDF matched the pinned SHA-256 and the retired English filename redirected to the Spanish PDF when checked.
+
 **Spanish-only brochure download, local release.** Both seven-chapter readers now serve the owner's ten-page Spanish PDF from `public/downloads/DigitalFace-Brochure-ES.pdf`. The former English file is removed and its URL has a temporary redirect. The approved link update preserves the page artwork and document metadata. Use `pnpm brochure:install "approved.pdf"` for an explicit replacement. `pnpm brochure:pdf` and `pnpm brochure:check` are read-only. Source, production build and 18 local browser downloads matched the pinned hash. All 304 tests, TypeScript and 31-route SEO checks passed. See `docs/brochure/pdf-export-guide.md` and `pdf-validation-report.md`. The owner handles publication.
 
 **December 14, 2026 · Phase 3 PDF downloads.** Both local brochure readers now link to the matching static PDF in `public/downloads/`. Run `pnpm brochure:pdf` to regenerate both editions and `pnpm brochure:check` to detect stale files. See `docs/brochure/pdf-export-guide.md` and `pdf-validation-report.md`. The existing analytics layer records `brochure_download_click` as intent. Local PDF checks, 12 download comparisons, the full build, TypeScript and all 304 tests passed. No deployment or live analytics verification occurred.

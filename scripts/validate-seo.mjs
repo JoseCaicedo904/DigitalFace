@@ -37,12 +37,13 @@ for (const route of all) {
   const dom = new JSDOM(html, { url: site.origin + route.url });
   const doc = dom.window.document;
   documents.set(route.url, doc);
-  const footer = doc.querySelector("footer");
+  const footer = doc.querySelector("footer[data-site-footer]");
   if (footer) {
     const links = footer.querySelectorAll('a[type="application/pdf"]');
     check(
       links.length === 1 &&
-        links[0].getAttribute("href") === "/downloads/" + brochure[route.locale].pdfFile &&
+        links[0].getAttribute("href") ===
+          "/downloads/" + brochure[route.locale].pdfFile &&
         links[0].getAttribute("hreflang") === "es" &&
         !footer.querySelector('a[href$="/brochure"]'),
       route.url + ": footer must link directly to the approved Spanish PDF",

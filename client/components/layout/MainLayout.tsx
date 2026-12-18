@@ -603,7 +603,7 @@ export default function MainLayout() {
           renders nothing until then. */}
       <ServiceRequestLauncher />
 
-      <footer className="mt-24 bg-slate-950 text-white">
+      <footer data-site-footer className="mt-24 bg-slate-950 text-white">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 py-16 sm:px-6 lg:flex-row lg:justify-between lg:px-8">
           <div className="max-w-md space-y-5">
             <Link to={homePath} className="flex items-center gap-3 text-white">
