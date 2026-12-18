@@ -84,6 +84,7 @@ describe("GA4 runtime behavior without any network requests", () => {
     analytics.trackEvent("brochure_download_click");
     window.history.replaceState({}, "", "/contact");
     analytics.trackEvent("brochure_download_click");
+    analytics.trackEvent("brochure_download_click", { page_source: "footer" });
     const events = window
       .dataLayer!.map((x) => Array.from(x as ArrayLike<unknown>))
       .filter((x) => x[0] === "event");
@@ -95,6 +96,16 @@ describe("GA4 runtime behavior without any network requests", () => {
           page_path: path,
           locale,
           page_location: "https://digitalface.app" + path,
+        },
+      ],
+      [
+        "event",
+        "brochure_download_click",
+        {
+          page_path: "/contact",
+          locale: "en",
+          page_location: "https://digitalface.app/contact",
+          page_source: "footer",
         },
       ],
     ]);

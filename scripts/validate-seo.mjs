@@ -37,6 +37,17 @@ for (const route of all) {
   const dom = new JSDOM(html, { url: site.origin + route.url });
   const doc = dom.window.document;
   documents.set(route.url, doc);
+  const footer = doc.querySelector("footer");
+  if (footer) {
+    const links = footer.querySelectorAll('a[type="application/pdf"]');
+    check(
+      links.length === 1 &&
+        links[0].getAttribute("href") === "/downloads/" + brochure[route.locale].pdfFile &&
+        links[0].getAttribute("hreflang") === "es" &&
+        !footer.querySelector('a[href$="/brochure"]'),
+      route.url + ": footer must link directly to the approved Spanish PDF",
+    );
+  }
   if (route.path === "/brochure") {
     const { pdfFile, download } = brochure[route.locale];
     const links = doc.querySelectorAll("a[download]");
@@ -309,11 +320,8 @@ for (const record of records) {
       link.text.length > 0,
       record.url + ": unnamed internal link " + link.href,
     );
-    if (
-      record.url === localized(record.locale, "/brochure") &&
-      url.pathname === "/downloads/" + brochure[record.locale].pdfFile
-    ) {
-      // Both readers share the static Spanish PDF checked against the manifest.
+    if (url.pathname === "/downloads/" + brochure[record.locale].pdfFile) {
+      // The shared footer and both readers link to the integrity-checked PDF.
       continue;
     }
     const linkLocale =

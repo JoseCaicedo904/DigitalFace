@@ -148,10 +148,14 @@ describe("Generated HTML hydrates without changing the page contract", () => {
       ).toBeNull();
     }
     if (url === "/" || url === "/es") {
-      const href = url === "/" ? "/brochure" : "/es/brochure";
-      expect(
-        document.querySelector(`footer a[href="${href}"]`)?.textContent,
-      ).toBe("Brochure DigitalFace");
+      const href = "/downloads/DigitalFace-Brochure-ES.pdf";
+      const link = document.querySelector(`footer a[href="${href}"]`);
+      expect(link?.textContent).toBe(
+        url === "/es" ? "Brochure DigitalFace (PDF)" : "DigitalFace brochure (PDF in Spanish)",
+      );
+      expect(link?.getAttribute("hreflang")).toBe("es");
+      expect(link?.getAttribute("type")).toBe("application/pdf");
+      expect(document.querySelector('footer a[href$="/brochure"]')).toBeNull();
       expect(document.querySelector(`header a[href="${href}"]`)).toBeNull();
     }
   });

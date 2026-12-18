@@ -196,10 +196,11 @@ function recordEvent(name: EventName, parameters: Parameters = {}) {
   if (typeof window === "undefined") return;
   const page = analyticsPage(window.location.pathname);
   if (!page || !initialize()) return;
-  // This is reader intent only. GA4 may also observe the PDF link automatically.
+  // The PDF is available from the standalone reader and the site footer.
   if (
     name === "brochure_download_click" &&
-    stripLocaleFromPathname(page.page_path) !== "/brochure"
+    stripLocaleFromPathname(page.page_path) !== "/brochure" &&
+    parameters.page_source !== "footer"
   )
     return;
   // Explicit whitelist so accidentally passing a lead payload never forwards PII.

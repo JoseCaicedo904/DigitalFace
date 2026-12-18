@@ -15,6 +15,7 @@ import {
   type ServiceGroupKey,
 } from "@/data/serviceCatalog";
 import { scrollToPageAnchor } from "@/lib/anchorScroll";
+import { trackEvent } from "@/lib/analytics";
 import {
   getIndustryNavLabels,
   industryHref,
@@ -203,8 +204,11 @@ export default function MainLayout() {
       { key: "about", label: t.nav.about, to: path("/about") },
       {
         key: "brochure",
-        label: "Brochure DigitalFace",
-        to: path("/brochure"),
+        label:
+          locale === "es"
+            ? "Brochure DigitalFace (PDF)"
+            : "DigitalFace brochure (PDF in Spanish)",
+        to: "/downloads/DigitalFace-Brochure-ES.pdf",
         footerOnly: true,
       },
       { key: "features", label: t.nav.features, to: path("/features") },
@@ -633,6 +637,15 @@ export default function MainLayout() {
                       <Link
                         className="text-white/80 transition hover:text-white"
                         to={item.to!}
+                        {...(item.key === "brochure" && {
+                          reloadDocument: true,
+                          hrefLang: "es",
+                          type: "application/pdf",
+                          onClick: () =>
+                            trackEvent("brochure_download_click", {
+                              page_source: "footer",
+                            }),
+                        })}
                       >
                         {item.label}
                       </Link>
