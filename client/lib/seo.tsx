@@ -9,8 +9,6 @@ import {
 } from "@/i18n/locale";
 
 export type PageMetadataOptions = {
-  image?: string;
-  imageAlt?: string;
   noindex?: boolean;
 };
 export type HeadData = ReturnType<typeof buildHead>;
@@ -46,14 +44,8 @@ export function buildHead(
     : [locale];
   const noindex = options.noindex || !route?.indexable;
   const canonical = route ? absoluteUrl(localePath(locale, route.path)) : null;
-  const image = options.image?.startsWith("https://")
-    ? options.image
-    : absoluteUrl(options.image || "/images/digitalface-post.png");
-  const imageAlt =
-    options.imageAlt ||
-    (locale === "es"
-      ? "DigitalFace Marketing: captación y agendamiento para clínicas"
-      : "DigitalFace Marketing: patient acquisition and booking for clinics");
+  const image = absoluteUrl("/images/digitalface-link-preview.png");
+  const imageAlt = locale === "es" ? "Logo de DigitalFace" : "DigitalFace logo";
   const meta = [
     { name: "description", content: description },
     {
@@ -75,13 +67,10 @@ export function buildHead(
         content: otherLocale === "es" ? "es_LA" : "en_US",
       })),
     { property: "og:image", content: image },
+    { property: "og:image:type", content: "image/png" },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
     { property: "og:image:alt", content: imageAlt },
-    ...(!options.image
-      ? [
-          { property: "og:image:width", content: "1536" },
-          { property: "og:image:height", content: "1024" },
-        ]
-      : []),
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },

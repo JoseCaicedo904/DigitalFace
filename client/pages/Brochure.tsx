@@ -10,7 +10,7 @@ import {
   X,
 } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import { BrochureSlide, chapters, studio } from "@/components/brochure/Slides";
+import { BrochureSlide, chapters } from "@/components/brochure/Slides";
 import "@/components/brochure/brochure.css";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { trackEvent } from "@/lib/analytics";
@@ -60,10 +60,7 @@ function Reader() {
   const finger = useRef<{ x: number; y: number } | null>(null);
   const chapterName = (i: number) => t[chapters[i].id].section;
   const fullLabel = fullscreen ? t.closeFull : t.full;
-  usePageMetadata(t.title, t.description, {
-    image: studio,
-    imageAlt: "DigitalFace",
-  });
+  usePageMetadata(t.title, t.description);
 
   useEffect(() => {
     const page = state?.brochureIndex;

@@ -17,13 +17,11 @@ export function usePageMetadata(
 ) {
   const { pathname } = useLocation();
   const collector = useContext(SeoContext);
-  const { image, imageAlt, noindex } = options;
+  const { noindex } = options;
   if (collector)
     collector.head = buildHead(pathname, title, description, options);
   useEffect(() => {
-    applyHead(
-      buildHead(pathname, title, description, { image, imageAlt, noindex }),
-    );
+    applyHead(buildHead(pathname, title, description, { noindex }));
     trackPageView(pathname, title);
-  }, [pathname, title, description, image, imageAlt, noindex]);
+  }, [pathname, title, description, noindex]);
 }

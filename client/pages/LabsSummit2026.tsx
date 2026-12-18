@@ -93,11 +93,6 @@ export default function LabsSummit2026() {
   usePageMetadata(
     "La Jugada del Crecimiento — Tuluá Labs Summit 2026 | DigitalFace",
     "Participa en La Jugada del Crecimiento de DigitalFace en Tuluá Labs Summit 2026. Descubre los seis premios para impulsar tu marca y conoce nuestras soluciones digitales.",
-    {
-      image: MEDIA + "digitalface-tulua.webp",
-      imageAlt:
-        "DigitalFace en Tuluá Labs Summit 2026: marketing, tecnología e inteligencia artificial",
-    },
   );
   const reveal = {
     initial: false as const,
