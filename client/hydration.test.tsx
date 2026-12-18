@@ -51,6 +51,8 @@ describe("Generated HTML hydrates without changing the page contract", () => {
   it.each([
     "/",
     "/es",
+    "/brochure",
+    "/es/brochure",
     "/pricing",
     "/es/contact",
     "/pay-per-service",
@@ -86,5 +88,71 @@ describe("Generated HTML hydrates without changing the page contract", () => {
     expect(document.querySelector("h1")?.textContent).toBe(heading);
     expect(document.querySelectorAll("h1")).toHaveLength(1);
     expect(document.querySelectorAll('link[rel="canonical"]')).toHaveLength(1);
+    if (url.endsWith("/brochure")) {
+      // Complete the lazy route import before exercising its document listeners.
+      await act(async () => {
+        await import("./pages/Brochure");
+      });
+      expect(errors).toEqual([]);
+      const download =
+        document.querySelector<HTMLAnchorElement>("nav a[download]");
+      const spanish = url.startsWith("/es/");
+      const file = "DigitalFace-Brochure-ES.pdf";
+      expect(download?.getAttribute("href")).toBe("/downloads/" + file);
+      expect(download?.getAttribute("hreflang")).toBe("es");
+      expect(download?.download).toBe(file);
+      expect(download?.getAttribute("aria-label")).toBe(
+        spanish
+          ? "Descargar brochure PDF"
+          : "Download brochure in Spanish (PDF)",
+      );
+      expect(fs.existsSync("dist/spa/downloads/DigitalFace-Brochure.pdf")).toBe(
+        false,
+      );
+      expect(download?.closest(".df-slide")).toBeNull();
+      expect(
+        fs
+          .readFileSync("dist/spa/downloads/" + file)
+          .equals(fs.readFileSync("public/downloads/" + file)),
+      ).toBe(true);
+      const activePage = () =>
+        document
+          .querySelector(".df-slide:not([hidden])")
+          ?.getAttribute("data-slide");
+      expect(document.querySelectorAll(".df-slide")).toHaveLength(7);
+      expect(activePage()).toBe("1");
+      expect(
+        document.querySelector('link[rel="stylesheet"][href*="/Brochure-"]'),
+      ).not.toBeNull();
+      const press = async (key: string) =>
+        act(async () => {
+          document.dispatchEvent(new KeyboardEvent("keydown", { key }));
+        });
+      await press("ArrowRight");
+      expect(activePage()).toBe("2");
+      await press("ArrowLeft");
+      expect(activePage()).toBe("1");
+      await press("End");
+      expect(activePage()).toBe("7");
+      expect(document.querySelector(".df-book")?.getAttribute("href")).toBe(
+        url.startsWith("/es/") ? "/es/book" : "/book",
+      );
+      await press("Home");
+      expect(activePage()).toBe("1");
+      window.dispatchEvent(new Event("pointerdown"));
+      expect(
+        document.querySelector("script[data-df-ghl-chat-widget-loader]"),
+      ).toBeNull();
+      expect(
+        document.querySelector("a.fixed[data-contact-channel=whatsapp]"),
+      ).toBeNull();
+    }
+    if (url === "/" || url === "/es") {
+      const href = url === "/" ? "/brochure" : "/es/brochure";
+      expect(
+        document.querySelector(`footer a[href="${href}"]`)?.textContent,
+      ).toBe("Brochure DigitalFace");
+      expect(document.querySelector(`header a[href="${href}"]`)).toBeNull();
+    }
   });
 });

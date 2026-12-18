@@ -74,6 +74,31 @@ async function productionAnalytics(
   return await import("./analytics");
 }
 describe("GA4 runtime behavior without any network requests", () => {
+  it.each([
+    ["/brochure", "en"],
+    ["/es/brochure", "es"],
+  ])("records one sanitized brochure click on %s", async (path, locale) => {
+    const analytics = await productionAnalytics(
+      "https://digitalface.app" + path + "?other=synthetic#private",
+    );
+    analytics.trackEvent("brochure_download_click");
+    window.history.replaceState({}, "", "/contact");
+    analytics.trackEvent("brochure_download_click");
+    const events = window
+      .dataLayer!.map((x) => Array.from(x as ArrayLike<unknown>))
+      .filter((x) => x[0] === "event");
+    expect(events).toEqual([
+      [
+        "event",
+        "brochure_download_click",
+        {
+          page_path: path,
+          locale,
+          page_location: "https://digitalface.app" + path,
+        },
+      ],
+    ]);
+  });
   it("preserves approved landing attribution across English and Spanish SPA page views", async () => {
     const analytics = await productionAnalytics(
       "https://digitalface.app/?utm_source=ga4test&utm_medium=cpc&utm_campaign=booking_test&utm_id=campaign-123&utm_content=hero&utm_term=dental+marketing&gclid=gclid-123&gbraid=gbraid-123&wbraid=wbraid-123&email=test@example.com&foo=bar",

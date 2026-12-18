@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import { lazy, Suspense, useState, type ComponentType } from "react";
 import MainLayout from "./components/layout/MainLayout";
 
@@ -13,7 +13,11 @@ import { ServiceRequestProvider } from "./components/request/ServiceRequestProvi
 import { Analytics } from "./components/seo/Analytics";
 import { WhatsAppButton } from "./components/contact/WhatsAppButton";
 import { GhlChatWidget } from "./components/ghl/GhlChatWidget";
-import { localePath, routeSupportsLocale } from "./i18n/locale";
+import {
+  localePath,
+  routeSupportsLocale,
+  stripLocaleFromPathname,
+} from "./i18n/locale";
 import site from "@shared/site.json";
 import { LabsSummitRedirect } from "./pages/LabsSummitRedirect";
 
@@ -26,6 +30,7 @@ const pages: Record<string, ComponentType> = {
   ),
   home: lazy(() => import("./pages/Index")),
   about: lazy(() => import("./pages/About")),
+  brochure: lazy(() => import("./pages/Brochure")),
   features: lazy(() => import("./pages/Features")),
   "paid-advertising": lazy(() => import("./pages/PaidAdvertising")),
   "pay-per-service": lazy(() => import("./pages/PayPerService")),
@@ -52,6 +57,17 @@ const pages: Record<string, ComponentType> = {
   ),
 };
 
+function FloatingContactWidgets() {
+  const { pathname } = useLocation();
+  if (stripLocaleFromPathname(pathname) === "/brochure") return null;
+  return (
+    <>
+      <GhlChatWidget />
+      <WhatsAppButton />
+    </>
+  );
+}
+
 /** Router supplied by the entry point: BrowserRouter or build-time StaticRouter. */
 export default function App() {
   const [queryClient] = useState(() => new QueryClient());
@@ -64,8 +80,7 @@ export default function App() {
           <ServiceRequestProvider>
             <ScrollToTop />
             <Analytics />
-            <GhlChatWidget />
-            <WhatsAppButton />
+            <FloatingContactWidgets />
             <Suspense
               fallback={
                 <div className="flex min-h-screen items-center justify-center bg-slate-950 text-sm font-semibold text-white">
@@ -102,7 +117,7 @@ export default function App() {
                   site.routes
                     .filter(
                       (route) =>
-                        route.layout === "industry" &&
+                        route.layout !== "corporate" &&
                         routeSupportsLocale(route.path, locale),
                     )
                     .map((route) => {

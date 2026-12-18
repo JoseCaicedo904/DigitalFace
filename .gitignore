@@ -33,3 +33,6 @@ dist-ssr
 !.env.example
 
 .vercel
+
+# Local review material includes unpublished portraits and source paths.
+/docs/brochure/

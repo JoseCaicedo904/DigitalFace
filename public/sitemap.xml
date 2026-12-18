@@ -29,6 +29,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalface.app/about" />
   </url>
   <url>
+    <loc>https://digitalface.app/brochure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitalface.app/brochure" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://digitalface.app/es/brochure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalface.app/brochure" />
+  </url>
+  <url>
+    <loc>https://digitalface.app/es/brochure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitalface.app/brochure" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://digitalface.app/es/brochure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalface.app/brochure" />
+  </url>
+  <url>
     <loc>https://digitalface.app/features</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://digitalface.app/features" />
     <xhtml:link rel="alternate" hreflang="es" href="https://digitalface.app/es/features" />

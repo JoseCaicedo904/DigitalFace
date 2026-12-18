@@ -1,0 +1,175 @@
+{
+  "en": {
+    "title": "DigitalFace Brochure | Marketing, Web Design & AI",
+    "description": "Explore DigitalFace’s campaigns, brand content, websites and AI workflows. See how we connect advertising with sales conversations and track the next step.",
+    "brand": "Marketing & technology",
+    "home": "DigitalFace home",
+    "language": "Cambiar a español",
+    "contents": "Contents",
+    "next": "Next page",
+    "prev": "Previous page",
+    "full": "Enter fullscreen",
+    "closeFull": "Exit fullscreen",
+    "close": "Close contents",
+    "reader": "DigitalFace brochure",
+    "page": "Page",
+    "unavailable": "Fullscreen is unavailable in this browser.",
+    "book": "Book a consultation",
+    "intro": {
+      "section": "Introduction",
+      "title": "DigitalFace",
+      "accent": "From first impression\nto first conversation.",
+      "body": "We plan campaigns, build websites and connect AI to your CRM so your sales team knows who to follow up with and why.",
+      "alt": "Presenter in a DigitalFace polo speaking to camera."
+    },
+    "ads": {
+      "section": "Marketing & advertising",
+      "title": "What makes\nsomeone ",
+      "accent": "stop?",
+      "body": "On Meta and TikTok, a product in use can catch someone’s eye. On Google, a search tells us what they already want.",
+      "detail": "We plan campaigns around that difference, test creative and use remarketing to reach people who showed interest.",
+      "alt": "Three vertical ad frames show a product demonstration, a presenter and a close-up.",
+      "caption": "Vertical video  /  Selected frames",
+      "case": "Neon Race",
+      "caseDetail": "Event promotion and online registration"
+    },
+    "creative": {
+      "section": "Content & branding",
+      "title": "One voice,\n",
+      "accent": "many formats.",
+      "body": "One customer question can become a short film, a social post and a follow-up email.",
+      "detail": "We write the script, direct the shoot and design the graphics. We manage social channels and email so each piece sounds like you.",
+      "alt": "DigitalFace presenter, a behind-the-scenes photograph and a camera operator in a production montage.",
+      "caption": "On set  /  In front of the lens"
+    },
+    "web": {
+      "section": "Web design & development",
+      "title": "After the click,\n",
+      "accent": "what’s next?",
+      "body": "A registration, a quote or a booking. We design responsive websites and landing pages around the action your customer wants to take.",
+      "detail": "We integrate scheduling, WhatsApp and conversion tracking, then manage hosting and site performance.",
+      "alt": "An aesthetic medicine website pairs consultation booking with a WhatsApp option.",
+      "alt2": "A dental website invites visitors to start an online evaluation or send a message.",
+      "caption": "Web design  /  Aesthetics + dentistry"
+    },
+    "ai": {
+      "section": "AI, CRM & automation",
+      "title": "Who answers\nafter ",
+      "accent": "hours?",
+      "body": "An AI assistant can reply on WhatsApp Business, ask what the person needs and help them choose an appointment.",
+      "detail": "We connect the conversation to your CRM, automate follow-up and route questions to your team with the context they need.",
+      "alt": "A sample workflow connects an incoming chat to an AI agent, a decision and a team notification.",
+      "caption": "Workflow  /  Example"
+    },
+    "analytics": {
+      "section": "Analytics & reporting",
+      "title": "Which ads\n",
+      "accent": "lead to bookings?",
+      "body": "We connect Google Analytics and campaign tracking with CRM records to see which inquiries become bookings.",
+      "detail": "Our reports show where people drop off. That helps you decide whether to change the ad, simplify the form or adjust follow-up.",
+      "caption": "Measurement example  /  Appointment booking",
+      "steps": ["Ad click", "Website visit", "Inquiry", "Booking"],
+      "descriptors": ["Campaign", "Landing page", "Form or chat", "Calendar"]
+    },
+    "contact": {
+      "section": "Get in touch",
+      "title": "Where do you\n",
+      "accent": "lose inquiries?",
+      "body": "Bring one example to a consultation. We’ll trace the path from your ad and website to your team’s reply and identify what to improve first.",
+      "alt": "Two presenters wearing DigitalFace polos in the same original photograph."
+    },
+    "detail": "Enlarge",
+    "closeDetail": "Close preview",
+    "download": "Download brochure in Spanish (PDF)",
+    "pdfFile": "DigitalFace-Brochure-ES.pdf"
+  },
+  "es": {
+    "title": "Brochure DigitalFace | Marketing, diseño web e IA",
+    "description": "Explora las campañas, contenidos, sitios web y flujos de IA de DigitalFace. Conoce cómo conectamos la publicidad con las conversaciones de venta y medimos cada paso.",
+    "brand": "Marketing y tecnología",
+    "home": "Inicio de DigitalFace",
+    "language": "Switch to English",
+    "contents": "Índice",
+    "next": "Página siguiente",
+    "prev": "Página anterior",
+    "full": "Pantalla completa",
+    "closeFull": "Salir de pantalla completa",
+    "close": "Cerrar índice",
+    "reader": "Brochure DigitalFace",
+    "page": "Página",
+    "unavailable": "Este navegador no permite entrar en pantalla completa.",
+    "book": "Agendar una consulta",
+    "intro": {
+      "section": "Introducción",
+      "title": "DigitalFace",
+      "accent": "Del primer anuncio\na la conversación.",
+      "body": "Diseñamos campañas y sitios web. Integramos la IA con tu CRM para que tu equipo sepa a quién contactar y por qué.",
+      "alt": "Presentador con camiseta de DigitalFace hablando a cámara."
+    },
+    "ads": {
+      "section": "Marketing y publicidad",
+      "title": "¿Qué capta la\n",
+      "accent": "atención?",
+      "body": "En Meta y TikTok, mostrar un producto en uso puede despertar interés. En Google, la búsqueda revela lo que la persona ya quiere.",
+      "detail": "Adaptamos la estrategia a cada canal, probamos distintas piezas y usamos remarketing para retomar el contacto con quienes mostraron interés.",
+      "alt": "Tres piezas verticales muestran una demostración, una presentadora y un detalle del producto.",
+      "caption": "Video vertical  /  Fotogramas",
+      "case": "Neon Race",
+      "caseDetail": "Promoción e inscripción en línea"
+    },
+    "creative": {
+      "section": "Contenido e identidad de marca",
+      "title": "Una voz,\n",
+      "accent": "varios formatos.",
+      "body": "Una pregunta de un cliente puede convertirse en un video corto, una publicación y un correo de seguimiento.",
+      "detail": "Escribimos el guion, dirigimos la grabación y diseñamos las piezas. Gestionamos tus redes y campañas de correo con la voz de tu marca.",
+      "alt": "Un presentador de DigitalFace, una foto del rodaje y una imagen de un camarógrafo.",
+      "caption": "Detrás de cámaras  /  Frente al lente"
+    },
+    "web": {
+      "section": "Diseño y desarrollo web",
+      "title": "Un clic,\n",
+      "accent": "¿y luego?",
+      "body": "Inscribirse, pedir una cotización o agendar una cita. Diseñamos sitios y páginas de campaña para que sea fácil hacerlo desde cualquier pantalla.",
+      "detail": "Integramos agenda, WhatsApp y medición de conversiones. Gestionamos el alojamiento y el rendimiento del sitio.",
+      "alt": "Detalle en inglés de un sitio de medicina estética con acceso a la agenda y WhatsApp.",
+      "alt2": "Detalle en inglés de un sitio odontológico con opciones de valoración en línea y mensajería.",
+      "caption": "Sitios web  /  Estética y odontología"
+    },
+    "ai": {
+      "section": "IA, CRM y automatización",
+      "title": "¿Quién responde\n",
+      "accent": "fuera de horario?",
+      "body": "Un asistente con IA puede responder por WhatsApp Business, preguntar qué necesita la persona y ayudarle a elegir una cita.",
+      "detail": "Conectamos la conversación con tu CRM, automatizamos el seguimiento y enviamos a tu equipo las preguntas que requieren atención personal.",
+      "alt": "Ejemplo de flujo que conecta un chat, un agente de IA, una decisión y un aviso al equipo.",
+      "caption": "Flujo  /  Ejemplo"
+    },
+    "analytics": {
+      "section": "Analítica e informes",
+      "title": "¿Qué campañas\n",
+      "accent": "generan citas?",
+      "body": "Combinamos Google Analytics y el seguimiento de campañas con los registros del CRM para saber qué consultas se convierten en citas.",
+      "detail": "Los informes muestran en qué paso se detienen las personas. Así puedes decidir si conviene ajustar el anuncio, simplificar el formulario o cambiar el seguimiento.",
+      "caption": "Ejemplo de medición  /  Reserva de citas",
+      "steps": ["Clic en el anuncio", "Visita al sitio", "Consulta", "Cita"],
+      "descriptors": [
+        "Campaña",
+        "Página de destino",
+        "Formulario o chat",
+        "Agenda"
+      ]
+    },
+    "contact": {
+      "section": "Contacto",
+      "title": "¿Dónde pierdes\n",
+      "accent": "oportunidades?",
+      "body": "Trae un ejemplo a la consulta. Revisaremos el recorrido desde el anuncio y tu sitio web hasta la respuesta de tu equipo para identificar qué mejorar primero.",
+      "alt": "Dos presentadores con camisetas de DigitalFace en la misma fotografía original."
+    },
+    "detail": "Ampliar",
+    "closeDetail": "Cerrar vista previa",
+    "download": "Descargar brochure PDF",
+    "pdfFile": "DigitalFace-Brochure-ES.pdf"
+  }
+}

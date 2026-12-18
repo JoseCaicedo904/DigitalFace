@@ -19,7 +19,14 @@ export default defineConfig(({ mode }) => ({
     port: Number(process.env.PORT) || 8080,
     fs: {
       allow: [".", "./client", "./shared"],
-      deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "server/**"],
+      deny: [
+        ".env",
+        ".env.*",
+        "*.{crt,pem}",
+        "**/.git/**",
+        "server/**",
+        "**/docs/brochure/**",
+      ],
     },
   },
   build: {

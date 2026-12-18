@@ -31,6 +31,16 @@
       "intent": "Brand and trust evaluation"
     },
     {
+      "id": "brochure",
+      "preloadImage": "/images/brochure/brand/studio.webp",
+      "path": "/brochure",
+      "layout": "standalone",
+      "indexable": true,
+      "type": "WebPage",
+      "topic": "DigitalFace marketing, web development and automation portfolio",
+      "intent": "Explore the agency's work and capabilities in an interactive brochure"
+    },
+    {
       "id": "features",
       "path": "/features",
       "layout": "corporate",

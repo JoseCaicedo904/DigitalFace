@@ -367,6 +367,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -845,7 +849,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 89116,
+    "htmlBytes": 89328,
     "incoming": [
       "/es",
       "/es/about",
@@ -870,6 +874,7 @@
       "/es/book",
       "/es/privacy",
       "/es/industries/paid-advertising",
+      "/es/brochure",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
       "/es/industries/med-spas",
@@ -1236,6 +1241,10 @@
       {
         "href": "/about",
         "text": "About"
+      },
+      {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
       },
       {
         "href": "/features",
@@ -1736,10 +1745,11 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 180738,
+    "htmlBytes": 180947,
     "incoming": [
       "/es",
       "/about",
+      "/brochure",
       "/features",
       "/industries/paid-advertising",
       "/pay-per-service",
@@ -1762,6 +1772,7 @@
       "/es",
       "/book",
       "/industries/paid-advertising",
+      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -2129,6 +2140,10 @@
       {
         "href": "/es/about",
         "text": "Nosotros"
+      },
+      {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
       },
       {
         "href": "/es/features",
@@ -2633,11 +2648,12 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 182402,
+    "htmlBytes": 182614,
     "incoming": [
       "/es/labs-summit-2026",
       "/",
       "/es/about",
+      "/es/brochure",
       "/es/features",
       "/es/industries/paid-advertising",
       "/es/pay-per-service",
@@ -2661,6 +2677,7 @@
       "/",
       "/es/book",
       "/es/industries/paid-advertising",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -2923,6 +2940,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -3037,7 +3058,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 84232,
+    "htmlBytes": 84441,
     "incoming": [
       "/",
       "/es/about",
@@ -3059,6 +3080,7 @@
       "/contact",
       "/es/about",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -3321,6 +3343,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -3439,7 +3465,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 85030,
+    "htmlBytes": 85242,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -3463,6 +3489,7 @@
       "/es/contact",
       "/about",
       "/es/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -3470,6 +3497,599 @@
       "/es/industries/med-spas",
       "/es/privacy",
       "/es/terms"
+    ]
+  },
+  {
+    "id": "brochure",
+    "preloadImage": "/images/brochure/brand/studio.webp",
+    "path": "/brochure",
+    "layout": "standalone",
+    "indexable": true,
+    "type": "WebPage",
+    "topic": "DigitalFace marketing, web development and automation portfolio",
+    "intent": "Explore the agency's work and capabilities in an interactive brochure",
+    "locale": "en",
+    "url": "/brochure",
+    "title": "DigitalFace Brochure | Marketing, Web Design & AI",
+    "description": "Explore DigitalFace’s campaigns, brand content, websites and AI workflows. See how we connect advertising with sales conversations and track the next step.",
+    "h1": "DigitalFace From first impression to first conversation.",
+    "canonical": "https://digitalface.app/brochure",
+    "indexStatus": "index, follow",
+    "alternates": {
+      "en": "https://digitalface.app/brochure",
+      "es": "https://digitalface.app/es/brochure",
+      "x-default": "https://digitalface.app/brochure"
+    },
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "DigitalFace From first impression to first conversation."
+      },
+      {
+        "level": 2,
+        "text": "What makes someone stop?"
+      },
+      {
+        "level": 2,
+        "text": "One voice, many formats."
+      },
+      {
+        "level": 2,
+        "text": "After the click, what’s next?"
+      },
+      {
+        "level": 2,
+        "text": "Who answers after hours?"
+      },
+      {
+        "level": 2,
+        "text": "Which ads lead to bookings?"
+      },
+      {
+        "level": 2,
+        "text": "Where do you lose inquiries?"
+      },
+      {
+        "level": 2,
+        "text": "Contents"
+      }
+    ],
+    "headingJumps": [],
+    "links": [
+      {
+        "href": "/book",
+        "text": "Book a consultation"
+      },
+      {
+        "href": "https://wa.me/573005061366?text=Hi%20DigitalFace%2C%20I'm%20interested%20in%20learning%20more%20about%20your%20services.",
+        "text": "Chat on WhatsApp"
+      },
+      {
+        "href": "mailto:sales@digitalface.app",
+        "text": "sales@digitalface.app"
+      },
+      {
+        "href": "/",
+        "text": "DigitalFace home"
+      },
+      {
+        "href": "/es/brochure",
+        "contentLocale": "es",
+        "text": "ES"
+      },
+      {
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Download brochure in Spanish (PDF)PDF (ES)"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/studio.webp",
+        "alt": "",
+        "loading": "eager",
+        "width": "1672",
+        "height": "941",
+        "class": "df-studio"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "",
+        "loading": "eager",
+        "width": "1460",
+        "height": "665",
+        "class": "df-nodes"
+      },
+      {
+        "src": "/images/brochure/people/filmmaker.webp",
+        "alt": "Presenter in a DigitalFace polo speaking to camera.",
+        "loading": "eager",
+        "width": "430",
+        "height": "379",
+        "class": "df-speaker"
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/marketing/neon-race.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "604",
+        "height": "413",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/marketing/video.webp",
+        "alt": "Three vertical ad frames show a product demonstration, a presenter and a close-up.",
+        "loading": "lazy",
+        "width": "1030",
+        "height": "680",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/production/location.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "305",
+        "height": "803",
+        "class": "df-location"
+      },
+      {
+        "src": "/images/brochure/production/camera.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "890",
+        "height": "1112",
+        "class": "df-camera"
+      },
+      {
+        "src": "/images/brochure/people/presenter.webp",
+        "alt": "DigitalFace presenter, a behind-the-scenes photograph and a camera operator in a production montage.",
+        "loading": "lazy",
+        "width": "486",
+        "height": "391",
+        "class": "df-presenter"
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/consultation.webp",
+        "alt": "An aesthetic medicine website pairs consultation booking with a WhatsApp option.",
+        "loading": "lazy",
+        "width": "929",
+        "height": "618",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/evaluation.webp",
+        "alt": "A dental website invites visitors to start an online evaluation or send a message.",
+        "loading": "lazy",
+        "width": "646",
+        "height": "786",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/consultation.webp",
+        "alt": "An aesthetic medicine website pairs consultation booking with a WhatsApp option.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/evaluation.webp",
+        "alt": "A dental website invites visitors to start an online evaluation or send a message.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/automation/conversation.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "904",
+        "height": "904",
+        "class": "df-chat"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "A sample workflow connects an incoming chat to an AI agent, a decision and a team notification.",
+        "loading": "lazy",
+        "width": "1460",
+        "height": "665",
+        "class": "df-flow"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "A sample workflow connects an incoming chat to an AI agent, a decision and a team notification.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/people/pair.webp",
+        "alt": "Two presenters wearing DigitalFace polos in the same original photograph.",
+        "loading": "lazy",
+        "width": "481",
+        "height": "348",
+        "class": "df-pair"
+      }
+    ],
+    "htmlBytes": 29395,
+    "incoming": [
+      "/",
+      "/about",
+      "/es/brochure",
+      "/features",
+      "/industries/paid-advertising",
+      "/pay-per-service",
+      "/pricing",
+      "/contact",
+      "/book",
+      "/booking-confirmed",
+      "/privacy",
+      "/terms"
+    ],
+    "outgoing": [
+      "/book",
+      "/",
+      "/es/brochure"
+    ]
+  },
+  {
+    "id": "brochure",
+    "preloadImage": "/images/brochure/brand/studio.webp",
+    "path": "/brochure",
+    "layout": "standalone",
+    "indexable": true,
+    "type": "WebPage",
+    "topic": "DigitalFace marketing, web development and automation portfolio",
+    "intent": "Explore the agency's work and capabilities in an interactive brochure",
+    "locale": "es",
+    "url": "/es/brochure",
+    "title": "Brochure DigitalFace | Marketing, diseño web e IA",
+    "description": "Explora las campañas, contenidos, sitios web y flujos de IA de DigitalFace. Conoce cómo conectamos la publicidad con las conversaciones de venta y medimos cada paso.",
+    "h1": "DigitalFace Del primer anuncio a la conversación.",
+    "canonical": "https://digitalface.app/es/brochure",
+    "indexStatus": "index, follow",
+    "alternates": {
+      "en": "https://digitalface.app/brochure",
+      "es": "https://digitalface.app/es/brochure",
+      "x-default": "https://digitalface.app/brochure"
+    },
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "DigitalFace Del primer anuncio a la conversación."
+      },
+      {
+        "level": 2,
+        "text": "¿Qué capta la atención?"
+      },
+      {
+        "level": 2,
+        "text": "Una voz, varios formatos."
+      },
+      {
+        "level": 2,
+        "text": "Un clic, ¿y luego?"
+      },
+      {
+        "level": 2,
+        "text": "¿Quién responde fuera de horario?"
+      },
+      {
+        "level": 2,
+        "text": "¿Qué campañas generan citas?"
+      },
+      {
+        "level": 2,
+        "text": "¿Dónde pierdes oportunidades?"
+      },
+      {
+        "level": 2,
+        "text": "Índice"
+      }
+    ],
+    "headingJumps": [],
+    "links": [
+      {
+        "href": "/es/book",
+        "text": "Agendar una consulta"
+      },
+      {
+        "href": "https://wa.me/573005061366?text=Hola%20DigitalFace%2C%20estoy%20interesado%20en%20conocer%20m%C3%A1s%20sobre%20sus%20servicios.",
+        "text": "Hablar por WhatsApp"
+      },
+      {
+        "href": "mailto:sales@digitalface.app",
+        "text": "sales@digitalface.app"
+      },
+      {
+        "href": "/es",
+        "text": "Inicio de DigitalFace"
+      },
+      {
+        "href": "/brochure",
+        "contentLocale": "en",
+        "text": "EN"
+      },
+      {
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Descargar brochure PDFPDF"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/studio.webp",
+        "alt": "",
+        "loading": "eager",
+        "width": "1672",
+        "height": "941",
+        "class": "df-studio"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "",
+        "loading": "eager",
+        "width": "1460",
+        "height": "665",
+        "class": "df-nodes"
+      },
+      {
+        "src": "/images/brochure/people/filmmaker.webp",
+        "alt": "Presentador con camiseta de DigitalFace hablando a cámara.",
+        "loading": "eager",
+        "width": "430",
+        "height": "379",
+        "class": "df-speaker"
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/marketing/neon-race.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "604",
+        "height": "413",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/marketing/video.webp",
+        "alt": "Tres piezas verticales muestran una demostración, una presentadora y un detalle del producto.",
+        "loading": "lazy",
+        "width": "1030",
+        "height": "680",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/production/location.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "305",
+        "height": "803",
+        "class": "df-location"
+      },
+      {
+        "src": "/images/brochure/production/camera.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "890",
+        "height": "1112",
+        "class": "df-camera"
+      },
+      {
+        "src": "/images/brochure/people/presenter.webp",
+        "alt": "Un presentador de DigitalFace, una foto del rodaje y una imagen de un camarógrafo.",
+        "loading": "lazy",
+        "width": "486",
+        "height": "391",
+        "class": "df-presenter"
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/consultation.webp",
+        "alt": "Detalle en inglés de un sitio de medicina estética con acceso a la agenda y WhatsApp.",
+        "loading": "lazy",
+        "width": "929",
+        "height": "618",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/evaluation.webp",
+        "alt": "Detalle en inglés de un sitio odontológico con opciones de valoración en línea y mensajería.",
+        "loading": "lazy",
+        "width": "646",
+        "height": "786",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/consultation.webp",
+        "alt": "Detalle en inglés de un sitio de medicina estética con acceso a la agenda y WhatsApp.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/web/evaluation.webp",
+        "alt": "Detalle en inglés de un sitio odontológico con opciones de valoración en línea y mensajería.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/automation/conversation.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "904",
+        "height": "904",
+        "class": "df-chat"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "Ejemplo de flujo que conecta un chat, un agente de IA, una decisión y un aviso al equipo.",
+        "loading": "lazy",
+        "width": "1460",
+        "height": "665",
+        "class": "df-flow"
+      },
+      {
+        "src": "/images/brochure/automation/flow.webp",
+        "alt": "Ejemplo de flujo que conecta un chat, un agente de IA, una decisión y un aviso al equipo.",
+        "loading": "lazy",
+        "width": null,
+        "height": null,
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/brand/mark.webp",
+        "alt": "DigitalFace",
+        "loading": "eager",
+        "width": "112",
+        "height": "208",
+        "class": ""
+      },
+      {
+        "src": "/images/brochure/people/pair.webp",
+        "alt": "Dos presentadores con camisetas de DigitalFace en la misma fotografía original.",
+        "loading": "lazy",
+        "width": "481",
+        "height": "348",
+        "class": "df-pair"
+      }
+    ],
+    "htmlBytes": 29728,
+    "incoming": [
+      "/es/labs-summit-2026",
+      "/es",
+      "/es/about",
+      "/brochure",
+      "/es/features",
+      "/es/industries/paid-advertising",
+      "/es/pay-per-service",
+      "/es/pricing",
+      "/es/contact",
+      "/es/book",
+      "/es/labs-summit-booking-confirmed",
+      "/es/privacy",
+      "/es/terms"
+    ],
+    "outgoing": [
+      "/es/book",
+      "/es",
+      "/brochure"
     ]
   },
   {
@@ -3780,6 +4400,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -3846,7 +4470,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 81994,
+    "htmlBytes": 82203,
     "incoming": [
       "/",
       "/about",
@@ -3871,6 +4495,7 @@
       "/contact",
       "/es/features",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -4231,6 +4856,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -4341,7 +4970,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 87916,
+    "htmlBytes": 88128,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -4368,6 +4997,7 @@
       "/features",
       "/es/book",
       "/es/industries/paid-advertising",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -4793,6 +5423,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -4931,7 +5565,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 105462,
+    "htmlBytes": 105671,
     "incoming": [
       "/",
       "/about",
@@ -4954,6 +5588,7 @@
       "/contact",
       "/es/industries/paid-advertising",
       "/book",
+      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -5378,6 +6013,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -5520,7 +6159,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 107360,
+    "htmlBytes": 107572,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -5544,6 +6183,7 @@
       "/es/contact",
       "/industries/paid-advertising",
       "/es/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -5912,6 +6552,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -5978,7 +6622,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 102041,
+    "htmlBytes": 102250,
     "incoming": [
       "/",
       "/about",
@@ -6004,6 +6648,7 @@
       "/es/pay-per-service",
       "/book",
       "/industries/paid-advertising",
+      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -6371,6 +7016,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -6441,7 +7090,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 103964,
+    "htmlBytes": 104176,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -6468,6 +7117,7 @@
       "/pay-per-service",
       "/es/book",
       "/es/industries/paid-advertising",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -6910,6 +7560,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -6976,7 +7630,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 129947,
+    "htmlBytes": 130156,
     "incoming": [
       "/",
       "/about",
@@ -7001,6 +7655,7 @@
       "/contact",
       "/es/pricing",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -7443,6 +8098,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -7513,7 +8172,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 132323,
+    "htmlBytes": 132535,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -7539,6 +8198,7 @@
       "/es/contact",
       "/pricing",
       "/es/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -7778,7 +8438,7 @@
       },
       {
         "href": "/book?from=contact",
-        "text": "DigitalFace consultation30 min · Times shown in ETOctober 2026Sat31Mon2Tue3Wed4Thu5Fri6Sat7Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
+        "text": "DigitalFace consultation30 min · Times shown in ETDecember 2026Fri18Sat19Mon21Tue22Wed23Thu24Fri25Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
       },
       {
         "href": "/es/about",
@@ -7835,6 +8495,10 @@
       {
         "href": "/about",
         "text": "About"
+      },
+      {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
       },
       {
         "href": "/features",
@@ -7903,7 +8567,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 70523,
+    "htmlBytes": 70739,
     "incoming": [
       "/",
       "/about",
@@ -7931,6 +8595,7 @@
       "/es/about",
       "/es/labs-summit-2026",
       "/es",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -8169,7 +8834,7 @@
       },
       {
         "href": "/es/book?from=contact",
-        "text": "Consulta DigitalFace30 min · Horarios en EToctubre de 2026sáb31lun2mar3mié4jue5vie6sáb7Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
+        "text": "Consulta DigitalFace30 min · Horarios en ETdiciembre de 2026vie18sáb19lun21mar22mié23jue24vie25Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
       },
       {
         "href": "/es/about",
@@ -8219,6 +8884,10 @@
       {
         "href": "/es/about",
         "text": "Nosotros"
+      },
+      {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
       },
       {
         "href": "/es/features",
@@ -8291,7 +8960,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 71412,
+    "htmlBytes": 71631,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -8318,6 +8987,7 @@
       "/contact",
       "/es/book",
       "/es/labs-summit-2026",
+      "/es/brochure",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -8552,6 +9222,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -8618,10 +9292,11 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 31243,
+    "htmlBytes": 31452,
     "incoming": [
       "/",
       "/about",
+      "/brochure",
       "/features",
       "/industries/paid-advertising",
       "/pay-per-service",
@@ -8643,6 +9318,7 @@
       "/pricing",
       "/contact",
       "/es/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -8877,6 +9553,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -8947,11 +9627,12 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 31910,
+    "htmlBytes": 32122,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
       "/es/about",
+      "/es/brochure",
       "/es/features",
       "/es/industries/paid-advertising",
       "/es/pay-per-service",
@@ -8973,6 +9654,7 @@
       "/es/pricing",
       "/es/contact",
       "/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -9184,6 +9866,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -9250,7 +9936,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 27592,
+    "htmlBytes": 27801,
     "incoming": [],
     "outgoing": [
       "/",
@@ -9260,6 +9946,7 @@
       "/pricing",
       "/contact",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -9470,6 +10157,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -9540,7 +10231,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 27332,
+    "htmlBytes": 27544,
     "incoming": [],
     "outgoing": [
       "/es",
@@ -9551,6 +10242,7 @@
       "/es/contact",
       "/es/book",
       "/es/labs-summit-2026",
+      "/es/brochure",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -9837,6 +10529,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -9903,7 +10599,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 36402,
+    "htmlBytes": 36611,
     "incoming": [
       "/",
       "/about",
@@ -9929,6 +10625,7 @@
       "/contact",
       "/es/privacy",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -10214,6 +10911,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -10284,7 +10985,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 37835,
+    "htmlBytes": 38047,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -10311,6 +11012,7 @@
       "/es/contact",
       "/privacy",
       "/es/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -10605,6 +11307,10 @@
         "text": "About"
       },
       {
+        "href": "/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/features",
         "text": "Sales System"
       },
@@ -10671,7 +11377,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 35092,
+    "htmlBytes": 35301,
     "incoming": [
       "/",
       "/about",
@@ -10697,6 +11403,7 @@
       "/contact",
       "/es/terms",
       "/book",
+      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -10990,6 +11697,10 @@
         "text": "Nosotros"
       },
       {
+        "href": "/es/brochure",
+        "text": "Brochure DigitalFace"
+      },
+      {
         "href": "/es/features",
         "text": "Sistema de Ventas"
       },
@@ -11060,7 +11771,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 36225,
+    "htmlBytes": 36437,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -11087,6 +11798,7 @@
       "/es/contact",
       "/terms",
       "/es/book",
+      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -11412,7 +12124,7 @@
       },
       {
         "href": "/book?from=dental-practices",
-        "text": "DigitalFace consultation30 min · Times shown in ETOctober 2026Sat31Mon2Tue3Wed4Thu5Fri6Sat7Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
+        "text": "DigitalFace consultation30 min · Times shown in ETDecember 2026Fri18Sat19Mon21Tue22Wed23Thu24Fri25Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
       },
       {
         "href": "/",
@@ -11538,7 +12250,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 212319,
+    "htmlBytes": 212432,
     "incoming": [
       "/",
       "/about",
@@ -11886,7 +12598,7 @@
       },
       {
         "href": "/es/book?from=dental-practices",
-        "text": "Consulta DigitalFace30 min · Horarios en EToctubre de 2026sáb31lun2mar3mié4jue5vie6sáb7Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
+        "text": "Consulta DigitalFace30 min · Horarios en ETdiciembre de 2026vie18sáb19lun21mar22mié23jue24vie25Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
       },
       {
         "href": "/es",
@@ -12012,7 +12724,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 215318,
+    "htmlBytes": 215431,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -12361,7 +13073,7 @@
       },
       {
         "href": "/book?from=aesthetic-medicine",
-        "text": "DigitalFace consultation30 min · Times shown in ETOctober 2026Sat31Mon2Tue3Wed4Thu5Fri6Sat7Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
+        "text": "DigitalFace consultation30 min · Times shown in ETDecember 2026Fri18Sat19Mon21Tue22Wed23Thu24Fri25Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
       },
       {
         "href": "/",
@@ -12487,7 +13199,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 212915,
+    "htmlBytes": 213028,
     "incoming": [
       "/",
       "/about",
@@ -12835,7 +13547,7 @@
       },
       {
         "href": "/es/book?from=aesthetic-medicine",
-        "text": "Consulta DigitalFace30 min · Horarios en EToctubre de 2026sáb31lun2mar3mié4jue5vie6sáb7Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
+        "text": "Consulta DigitalFace30 min · Horarios en ETdiciembre de 2026vie18sáb19lun21mar22mié23jue24vie25Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
       },
       {
         "href": "/es",
@@ -12961,7 +13673,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 215843,
+    "htmlBytes": 215956,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -13310,7 +14022,7 @@
       },
       {
         "href": "/book?from=med-spas",
-        "text": "DigitalFace consultation30 min · Times shown in ETOctober 2026Sat31Mon2Tue3Wed4Thu5Fri6Sat7Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
+        "text": "DigitalFace consultation30 min · Times shown in ETDecember 2026Fri18Sat19Mon21Tue22Wed23Thu24Fri25Available times9:00 AM10:30 AM1:00 PM2:30 PM4:00 PM5:30 PM"
       },
       {
         "href": "/",
@@ -13436,7 +14148,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 212226,
+    "htmlBytes": 212339,
     "incoming": [
       "/",
       "/about",
@@ -13784,7 +14496,7 @@
       },
       {
         "href": "/es/book?from=med-spas",
-        "text": "Consulta DigitalFace30 min · Horarios en EToctubre de 2026sáb31lun2mar3mié4jue5vie6sáb7Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
+        "text": "Consulta DigitalFace30 min · Horarios en ETdiciembre de 2026vie18sáb19lun21mar22mié23jue24vie25Horarios disponibles9:00 a. m.10:30 a. m.1:00 p. m.2:30 p. m.4:00 p. m.5:30 p. m."
       },
       {
         "href": "/es",
@@ -13910,7 +14622,7 @@
         "class": "h-9 w-9 rounded-xl object-contain"
       }
     ],
-    "htmlBytes": 215261,
+    "htmlBytes": 215374,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",

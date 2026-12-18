@@ -10,6 +10,7 @@ import {
 } from "@/lib/metaPixel";
 
 type EventName =
+  | "brochure_download_click"
   | "generate_lead"
   | "consultation_click"
   | "contact_click"
@@ -195,6 +196,12 @@ function recordEvent(name: EventName, parameters: Parameters = {}) {
   if (typeof window === "undefined") return;
   const page = analyticsPage(window.location.pathname);
   if (!page || !initialize()) return;
+  // This is reader intent only. GA4 may also observe the PDF link automatically.
+  if (
+    name === "brochure_download_click" &&
+    stripLocaleFromPathname(page.page_path) !== "/brochure"
+  )
+    return;
   // Explicit whitelist so accidentally passing a lead payload never forwards PII.
   const safe: Record<string, string | number> = {
     ...page,

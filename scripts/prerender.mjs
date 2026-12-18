@@ -5,6 +5,16 @@ const { routes } = JSON.parse(await fs.readFile("shared/site.json", "utf8"));
 const template = await fs.readFile("dist/spa/index.html", "utf8");
 if (!template.includes("<!--seo-head-->"))
   throw new Error("SEO head marker missing");
+// Show the styled first page before React hydrates the lazy brochure route.
+// Other pages do not need to download this presentation stylesheet.
+const brochureStyle = (await fs.readdir("dist/spa/assets")).find((file) =>
+  /^brochure-[\w-]+\.css$/i.test(file),
+);
+if (!brochureStyle) throw new Error("Missing brochure stylesheet");
+const brochureTemplate = template.replace(
+  "</head>",
+  `<link rel="stylesheet" crossorigin href="/assets/${brochureStyle}"></head>`,
+);
 const urls = routes.flatMap((route) =>
   (route.locales || ["en", "es"]).map((locale) =>
     locale === "en"
@@ -17,7 +27,9 @@ const urls = routes.flatMap((route) =>
 for (const url of [...urls, "/404", "/es/404"]) {
   const result = await render(url);
   const isError = !urls.includes(url);
-  const html = template
+  const pageTemplate =
+    url === "/brochure" || url === "/es/brochure" ? brochureTemplate : template;
+  const html = pageTemplate
     .replace(
       '<html lang="en">',
       '<html lang="' + result.locale + '" data-prerendered="' + !isError + '">',

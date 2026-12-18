@@ -2,9 +2,14 @@ import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 import { JSDOM } from "jsdom";
+import { checkBrochurePdfs } from "./check-brochure-pdfs.mjs";
 
+const brochure = JSON.parse(
+  fs.readFileSync("client/i18n/content/brochure.json", "utf8"),
+);
 const site = JSON.parse(fs.readFileSync("shared/site.json", "utf8"));
 const output = "dist/spa";
+await checkBrochurePdfs(output);
 const localized = (locale, base) =>
   locale === "en" ? base : base === "/" ? "/es" : "/es" + base;
 const localesFor = (route) => route.locales || ["en", "es"];
@@ -32,6 +37,18 @@ for (const route of all) {
   const dom = new JSDOM(html, { url: site.origin + route.url });
   const doc = dom.window.document;
   documents.set(route.url, doc);
+  if (route.path === "/brochure") {
+    const { pdfFile, download } = brochure[route.locale];
+    const links = doc.querySelectorAll("a[download]");
+    check(
+      links.length === 1 &&
+        links[0].getAttribute("href") === "/downloads/" + pdfFile &&
+        links[0].getAttribute("hreflang") === "es" &&
+        links[0].getAttribute("download") === pdfFile &&
+        links[0].getAttribute("aria-label") === download,
+      route.url + ": missing or incorrect localized brochure download",
+    );
+  }
   const find = (selector, attribute = "content") =>
     doc.querySelector(selector)?.getAttribute(attribute) || "";
   const title = cleanText(doc.title);
@@ -292,6 +309,13 @@ for (const record of records) {
       link.text.length > 0,
       record.url + ": unnamed internal link " + link.href,
     );
+    if (
+      record.url === localized(record.locale, "/brochure") &&
+      url.pathname === "/downloads/" + brochure[record.locale].pdfFile
+    ) {
+      // Both readers share the static Spanish PDF checked against the manifest.
+      continue;
+    }
     const linkLocale =
       url.pathname === "/es" || url.pathname.startsWith("/es/") ? "es" : "en";
     if (

@@ -201,6 +201,12 @@ export default function MainLayout() {
     () => [
       { key: "home", label: t.nav.home, to: path("/") },
       { key: "about", label: t.nav.about, to: path("/about") },
+      {
+        key: "brochure",
+        label: "Brochure DigitalFace",
+        to: path("/brochure"),
+        footerOnly: true,
+      },
       { key: "features", label: t.nav.features, to: path("/features") },
       {
         key: "payPerService",
@@ -215,6 +221,7 @@ export default function MainLayout() {
               key: "labsSummit",
               label: "Tuluá Labs Summit",
               to: "/es/labs-summit-2026",
+              footerOnly: true,
             },
           ]
         : []),
@@ -222,8 +229,7 @@ export default function MainLayout() {
     [t, path, locale],
   );
 
-  // Keep the event discoverable in the footer without crowding either header.
-  const headerNavItems = navItems.filter((item) => item.key !== "labsSummit");
+  const headerNavItems = navItems.filter((item) => !item.footerOnly);
 
   const industryNav = useMemo(
     () => [
