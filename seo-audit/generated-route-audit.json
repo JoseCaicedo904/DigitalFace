@@ -367,8 +367,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -849,7 +849,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 89328,
+    "htmlBytes": 89421,
     "incoming": [
       "/es",
       "/es/about",
@@ -874,7 +874,6 @@
       "/es/book",
       "/es/privacy",
       "/es/industries/paid-advertising",
-      "/es/brochure",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
       "/es/industries/med-spas",
@@ -1243,8 +1242,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -1745,7 +1744,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 180947,
+    "htmlBytes": 181054,
     "incoming": [
       "/es",
       "/about",
@@ -1772,7 +1771,6 @@
       "/es",
       "/book",
       "/industries/paid-advertising",
-      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -2142,8 +2140,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -2648,7 +2646,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 182614,
+    "htmlBytes": 182707,
     "incoming": [
       "/es/labs-summit-2026",
       "/",
@@ -2677,7 +2675,6 @@
       "/",
       "/es/book",
       "/es/industries/paid-advertising",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -2940,8 +2937,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -3058,7 +3055,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 84441,
+    "htmlBytes": 84548,
     "incoming": [
       "/",
       "/es/about",
@@ -3080,7 +3077,6 @@
       "/contact",
       "/es/about",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -3343,8 +3339,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -3465,7 +3461,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 85242,
+    "htmlBytes": 85335,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -3489,7 +3485,6 @@
       "/es/contact",
       "/about",
       "/es/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -3776,18 +3771,7 @@
     ],
     "htmlBytes": 29395,
     "incoming": [
-      "/",
-      "/about",
-      "/es/brochure",
-      "/features",
-      "/industries/paid-advertising",
-      "/pay-per-service",
-      "/pricing",
-      "/contact",
-      "/book",
-      "/booking-confirmed",
-      "/privacy",
-      "/terms"
+      "/es/brochure"
     ],
     "outgoing": [
       "/book",
@@ -4072,19 +4056,7 @@
     ],
     "htmlBytes": 29728,
     "incoming": [
-      "/es/labs-summit-2026",
-      "/es",
-      "/es/about",
-      "/brochure",
-      "/es/features",
-      "/es/industries/paid-advertising",
-      "/es/pay-per-service",
-      "/es/pricing",
-      "/es/contact",
-      "/es/book",
-      "/es/labs-summit-booking-confirmed",
-      "/es/privacy",
-      "/es/terms"
+      "/brochure"
     ],
     "outgoing": [
       "/es/book",
@@ -4400,8 +4372,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -4470,7 +4442,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 82203,
+    "htmlBytes": 82310,
     "incoming": [
       "/",
       "/about",
@@ -4495,7 +4467,6 @@
       "/contact",
       "/es/features",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -4856,8 +4827,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -4970,7 +4941,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 88128,
+    "htmlBytes": 88221,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -4997,7 +4968,6 @@
       "/features",
       "/es/book",
       "/es/industries/paid-advertising",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -5423,8 +5393,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -5565,7 +5535,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 105671,
+    "htmlBytes": 105778,
     "incoming": [
       "/",
       "/about",
@@ -5588,7 +5558,6 @@
       "/contact",
       "/es/industries/paid-advertising",
       "/book",
-      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -6013,8 +5982,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -6159,7 +6128,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 107572,
+    "htmlBytes": 107665,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -6183,7 +6152,6 @@
       "/es/contact",
       "/industries/paid-advertising",
       "/es/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -6552,8 +6520,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -6622,7 +6590,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 102250,
+    "htmlBytes": 102357,
     "incoming": [
       "/",
       "/about",
@@ -6648,7 +6616,6 @@
       "/es/pay-per-service",
       "/book",
       "/industries/paid-advertising",
-      "/brochure",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
       "/industries/med-spas",
@@ -7016,8 +6983,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -7090,7 +7057,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 104176,
+    "htmlBytes": 104269,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -7117,7 +7084,6 @@
       "/pay-per-service",
       "/es/book",
       "/es/industries/paid-advertising",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -7560,8 +7526,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -7630,7 +7596,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 130156,
+    "htmlBytes": 130263,
     "incoming": [
       "/",
       "/about",
@@ -7655,7 +7621,6 @@
       "/contact",
       "/es/pricing",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -8098,8 +8063,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -8172,7 +8137,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 132535,
+    "htmlBytes": 132628,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -8198,7 +8163,6 @@
       "/es/contact",
       "/pricing",
       "/es/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -8497,8 +8461,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -8567,7 +8531,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 70739,
+    "htmlBytes": 70846,
     "incoming": [
       "/",
       "/about",
@@ -8595,7 +8559,6 @@
       "/es/about",
       "/es/labs-summit-2026",
       "/es",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -8886,8 +8849,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -8960,7 +8923,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 71631,
+    "htmlBytes": 71724,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -8987,7 +8950,6 @@
       "/contact",
       "/es/book",
       "/es/labs-summit-2026",
-      "/es/brochure",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -9222,8 +9184,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -9292,7 +9254,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 31452,
+    "htmlBytes": 31559,
     "incoming": [
       "/",
       "/about",
@@ -9318,7 +9280,6 @@
       "/pricing",
       "/contact",
       "/es/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -9553,8 +9514,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -9627,7 +9588,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 32122,
+    "htmlBytes": 32215,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -9654,7 +9615,6 @@
       "/es/pricing",
       "/es/contact",
       "/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -9866,8 +9826,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -9936,7 +9896,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 27801,
+    "htmlBytes": 27908,
     "incoming": [],
     "outgoing": [
       "/",
@@ -9946,7 +9906,6 @@
       "/pricing",
       "/contact",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -10157,8 +10116,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -10231,7 +10190,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 27544,
+    "htmlBytes": 27637,
     "incoming": [],
     "outgoing": [
       "/es",
@@ -10242,7 +10201,6 @@
       "/es/contact",
       "/es/book",
       "/es/labs-summit-2026",
-      "/es/brochure",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
       "/es/industries/aesthetic-medicine",
@@ -10529,8 +10487,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -10599,7 +10557,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 36611,
+    "htmlBytes": 36718,
     "incoming": [
       "/",
       "/about",
@@ -10625,7 +10583,6 @@
       "/contact",
       "/es/privacy",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -10911,8 +10868,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -10985,7 +10942,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 38047,
+    "htmlBytes": 38140,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -11012,7 +10969,6 @@
       "/es/contact",
       "/privacy",
       "/es/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
@@ -11307,8 +11263,8 @@
         "text": "About"
       },
       {
-        "href": "/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "DigitalFace brochure (PDF in Spanish)"
       },
       {
         "href": "/features",
@@ -11377,7 +11333,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 35301,
+    "htmlBytes": 35408,
     "incoming": [
       "/",
       "/about",
@@ -11403,7 +11359,6 @@
       "/contact",
       "/es/terms",
       "/book",
-      "/brochure",
       "/industries/paid-advertising",
       "/industries/dental-practices",
       "/industries/aesthetic-medicine",
@@ -11697,8 +11652,8 @@
         "text": "Nosotros"
       },
       {
-        "href": "/es/brochure",
-        "text": "Brochure DigitalFace"
+        "href": "/downloads/DigitalFace-Brochure-ES.pdf",
+        "text": "Brochure DigitalFace (PDF)"
       },
       {
         "href": "/es/features",
@@ -11771,7 +11726,7 @@
         "class": "h-10 w-10 rounded-xl object-contain shadow-brand-soft"
       }
     ],
-    "htmlBytes": 36437,
+    "htmlBytes": 36530,
     "incoming": [
       "/es/labs-summit-2026",
       "/es",
@@ -11798,7 +11753,6 @@
       "/es/contact",
       "/terms",
       "/es/book",
-      "/es/brochure",
       "/es/labs-summit-2026",
       "/es/industries/paid-advertising",
       "/es/industries/dental-practices",
